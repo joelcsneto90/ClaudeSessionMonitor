@@ -2,6 +2,8 @@
 
 Painel local que mostra, em tempo real, as sessões do Claude Code abertas na máquina.
 
+![Painel do ClaudeStatus com sessões agrupadas por projeto](screenshot.png)
+
 ## Propósito
 
 Quem trabalha com várias sessões do Claude Code em paralelo (CLI e extensão do VS Code) perde o controle de qual está ocupada, qual espera input, quanto de contexto cada uma já gastou e quanto resta dos limites da conta. O ClaudeStatus resolve isso em uma única página local:
